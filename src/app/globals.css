@@ -1,0 +1,282 @@
+@import "tailwindcss";
+
+@theme {
+  /* Custom Redefined Color Palette */
+  --color-gold-50: #fbf9f2;
+  --color-gold-100: #f5f0e1;
+  --color-gold-200: #eae0c2;
+  --color-gold-300: #CFBD87;
+  --color-gold-400: #dfc882;
+  --color-gold-500: #eab308;
+  --color-gold-600: #b88b06;
+  --color-gold-700: #594403;
+  --color-gold-800: #423202;
+  --color-gold-900: #2c2101;
+  --color-gold-950: #181200;
+
+  /* Dark Color Palette (OLED Black) */
+  --color-dark-900: #050505;
+  --color-dark-800: #0c0c0c;
+  --color-dark-700: #141414;
+  --color-dark-600: #1f1f1f;
+  --color-dark-500: #2a2a2a;
+  --color-dark-400: #3a3a3a;
+
+  /* Cream Color Palette */
+  --color-cream-50: #fafafa;
+  --color-cream-100: #f5f5f5;
+  --color-cream-200: #e5e5e5;
+  --color-cream-300: #CFBD87;
+
+  /* Fonts */
+  --font-display: "Geist Display", "Satoshi", "Cabinet Grotesk", system-ui, sans-serif;
+  --font-body: "Geist", "Outfit", "Inter Tight", system-ui, sans-serif;
+  --font-mono: "Geist Mono", "JetBrains Mono", monospace;
+  --font-bodoni: "Bodoni Moda Local", serif;
+  --font-bodoni-display: "Bodoni Moda Display", serif;
+}
+
+/* Local Bodoni Moda Font Registration (.ttf) */
+@font-face {
+  font-family: 'Bodoni Moda Local';
+  src: url('/fonts/static/BodoniModa_28pt-MediumItalic.ttf') format('truetype');
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Bodoni Moda Display';
+  src: url('/fonts/static/BodoniModa_72pt-Black.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --background: #050505;
+  --foreground: #fafafa;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  color: var(--foreground);
+  background: #050505;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+:focus-visible {
+  outline: 1px solid var(--color-gold-300);
+  outline-offset: 2px;
+}
+
+::selection {
+  background-color: var(--color-gold-500);
+  color: var(--color-dark-900);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a2a2a;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #eab308;
+}
+
+/* Bodoni Moda Font Utilities */
+.font-bodoni {
+  font-family: 'Bodoni Moda Local', serif;
+}
+
+.font-bodoni-display {
+  font-family: 'Bodoni Moda Display', serif;
+}
+
+/* Editorial & Minimalist Utility Classes */
+.section-minimal {
+  position: relative;
+  padding-top: 10rem;
+  padding-bottom: 10rem;
+  background-color: #050505;
+}
+
+@media (min-width: 640px) {
+  .section-minimal {
+    padding-top: 14rem;
+    padding-bottom: 14rem;
+  }
+}
+
+.container-minimal {
+  width: 100%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  items-center: center;
+  justify-content: center;
+}
+
+.card-minimal {
+  background-color: #0c0c0c;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 2.5rem;
+  transition: border-color 300ms ease, transform 300ms ease;
+}
+
+.card-minimal:hover {
+  border-color: rgba(234, 179, 8, 0.35);
+}
+
+.btn-editorial {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 2rem;
+  background-color: #fafafa;
+  color: #050505;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.875rem;
+  letter-spacing: -0.01em;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 200ms ease;
+  cursor: pointer;
+}
+
+.btn-editorial:hover {
+  background-color: #eab308;
+  border-color: #eab308;
+  color: #050505;
+}
+
+.btn-outline-editorial {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 2rem;
+  background-color: transparent;
+  color: #fafafa;
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 0.875rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  transition: all 200ms ease;
+  cursor: pointer;
+}
+
+.btn-outline-editorial:hover {
+  border-color: rgba(234, 179, 8, 0.5);
+  background-color: rgba(255, 255, 255, 0.04);
+}
+
+.eyebrow-minimal {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: #CFBD87;
+  padding: 0.375rem 0.875rem;
+  background-color: rgba(234, 179, 8, 0.08);
+  border: 1px solid rgba(234, 179, 8, 0.25);
+  border-radius: 6px;
+  margin-bottom: 1.5rem;
+}
+
+/* Explicit high-contrast input styling so typed letters and placeholders are 100% visible */
+.input, .input-editorial {
+  width: 100%;
+  padding: 1rem 1.25rem;
+  font-size: 1rem;
+  color: #fafafa !important;
+  background-color: #121212 !important;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 200ms ease, box-shadow 200ms ease;
+}
+
+.input::placeholder, .input-editorial::placeholder {
+  color: rgba(207, 189, 135, 0.5) !important;
+}
+
+.input:focus, .input-editorial:focus {
+  border-color: #eab308 !important;
+  box-shadow: 0 0 15px rgba(234, 179, 8, 0.25);
+}
+
+/* Gradient text utility */
+.gradient-gold {
+  background: linear-gradient(135deg, #fafafa 0%, #CFBD87 50%, #eab308 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@keyframes pulseSave {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(234, 179, 8, 0.7);
+  }
+  50% {
+    transform: scale(1.04);
+    box-shadow: 0 0 0 12px rgba(234, 179, 8, 0);
+  }
+}
+
+.animate-pulse-save {
+  animation: pulseSave 1.6s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+@media (max-width: 768px) {
+  .mobile-rubber-bounce {
+    overscroll-behavior-y: auto;
+  }
+}

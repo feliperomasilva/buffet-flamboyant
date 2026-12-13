@@ -1,0 +1,25 @@
+# robots.txt for Buffet Flamboyant - Optimized for SEO and AI Search Crawlers (ChatGPT, Claude, Gemini, Perplexity)
+
+User-agent: *
+Allow: /
+
+# Allow AI Answer Engines & Search Bots
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://buffetflamboyant.com.br/sitemap.xml
