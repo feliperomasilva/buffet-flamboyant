@@ -29,10 +29,10 @@ const PILLARS = [
 
 export function ThreePillars() {
   return (
-    <section className="section-minimal relative overflow-hidden" id="pillars" aria-label="Nossos diferenciais">
+    <section className="section-minimal sm:pt-[85px]! relative overflow-hidden" id="pillars" aria-label="Nossos diferenciais">
       <div className="container-minimal relative z-10">
         <motion.div
-          className="text-center mb-20 max-w-2xl mx-auto"
+          className="text-center mb-20 sm:mb-[125px] max-w-2xl mx-auto"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
@@ -42,7 +42,7 @@ export function ThreePillars() {
           <h2 className="text-3xl sm:text-5xl font-display font-bold tracking-tight gradient-gold mt-2">
             Referência Absoluta
           </h2>
-          <p className="text-cream-200/80 text-base sm:text-lg mt-4 font-light">
+          <p className="text-cream-200/80 text-base sm:text-lg mt-4 sm:mt-6 font-light">
             O padrão de excelência que define cada celebração no Buffet Flamboyant.
           </p>
         </motion.div>

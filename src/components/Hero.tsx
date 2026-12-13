@@ -145,11 +145,11 @@ export function Hero() {
           initial={{ opacity: 0, y: 35 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1.3, delay: 0.7, ease: [0.23, 1, 0.32, 1] }}
-          className="flex flex-col sm:flex-row gap-5 items-center justify-center w-full max-w-lg mx-auto mt-6"
+          className="flex flex-col sm:flex-row gap-5 sm:gap-[13px] items-center justify-center w-full max-w-2xl mx-auto mt-6"
         >
           <button
             onClick={handleCTAClick}
-            className="group relative w-full sm:w-auto inline-flex items-center justify-center gap-3 px-9 py-4.5 rounded-2xl bg-gradient-to-r from-gold-300 via-gold-500 to-gold-600 text-dark-900 font-bold text-sm font-mono uppercase tracking-wider shadow-[0_0_35px_rgba(234,179,8,0.5),inset_0_1px_1px_rgba(255,255,255,0.4)] hover:shadow-[0_0_50px_rgba(234,179,8,0.8)] transition-all duration-300 cursor-pointer overflow-hidden active:scale-95"
+            className="group relative w-full sm:w-auto inline-flex items-center justify-center gap-3 px-9 sm:px-[48.5px] py-4.5 sm:py-[18.5px] rounded-2xl bg-gradient-to-r from-gold-300 via-gold-500 to-gold-600 text-dark-900 font-bold text-sm font-mono uppercase tracking-wider shadow-[0_0_35px_rgba(234,179,8,0.5),inset_0_1px_1px_rgba(255,255,255,0.4)] hover:shadow-[0_0_50px_rgba(234,179,8,0.8)] transition-all duration-300 cursor-pointer overflow-hidden active:scale-95"
             aria-label="Solicitar Orçamento"
           >
             <span className="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300 pointer-events-none" />
@@ -163,7 +163,7 @@ export function Hero() {
 
           <button
             onClick={() => scrollToElement('carousel', 80)}
-            className="group relative w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-9 py-4.5 rounded-2xl bg-white/[0.05] border border-gold-500/30 text-gold-200 font-semibold text-sm font-mono uppercase tracking-wider cursor-pointer shadow-[0_10px_30px_rgba(0,0,0,0.5),inset_0_1px_1px_rgba(255,255,255,0.15)] hover:border-gold-400 hover:bg-gold-500/10 hover:shadow-[0_0_30px_rgba(234,179,8,0.3)] transition-all duration-300 backdrop-blur-xl"
+            className="group relative w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-9 sm:px-[57px] py-4.5 sm:py-[19.5px] rounded-2xl bg-white/[0.05] border border-gold-500/30 text-gold-200 font-semibold text-sm font-mono uppercase tracking-wider cursor-pointer shadow-[0_10px_30px_rgba(0,0,0,0.5),inset_0_1px_1px_rgba(255,255,255,0.15)] hover:border-gold-400 hover:bg-gold-500/10 hover:shadow-[0_0_30px_rgba(234,179,8,0.3)] transition-all duration-300 backdrop-blur-xl"
             aria-label="Ver Celebrações"
           >
             <span>Ver Celebrações</span>
