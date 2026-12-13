@@ -72,10 +72,10 @@ export function Carousel() {
   }, [handlePrev, handleNext]);
 
   return (
-    <section className="section-minimal flex flex-col items-center justify-center text-center overflow-hidden" id="carousel" aria-label="Celebrações">
+    <section className="section-minimal sm:pt-[131px]! sm:pb-[202px]! flex flex-col items-center justify-center text-center overflow-hidden" id="carousel" aria-label="Celebrações">
       <div className="container-minimal w-full flex flex-col items-center justify-center mx-auto">
         <motion.div
-          className="mb-16 max-w-3xl mx-auto px-4 text-center"
+          className="mb-16 sm:mb-[77px] max-w-3xl mx-auto px-4 text-center"
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
@@ -91,7 +91,7 @@ export function Carousel() {
         </motion.div>
 
         {/* Carousel Showcase with Prominent Center Image & Smaller Peek Sides */}
-        <div className="relative w-full max-w-[1450px] mx-auto flex items-center justify-center gap-6 py-4 px-2">
+        <div className="relative w-full xl:w-[1267px] max-w-[1450px] mx-auto flex items-center justify-center gap-6 py-4 px-2">
           {/* Previous Peek Slide (Smaller) */}
           <motion.div
             onClick={handlePrev}
@@ -171,7 +171,7 @@ export function Carousel() {
           initial={{ opacity: 0, y: 15 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
-          className="mt-8 max-w-3xl mx-auto text-center px-4"
+          className="mt-8 sm:mt-[47px] max-w-3xl mx-auto text-center px-4"
         >
           <div className="flex items-center justify-center gap-3 mb-2">
             <span className="text-xs font-mono uppercase tracking-[0.25em] text-gold-300 px-3 py-1 bg-black/60 backdrop-blur-md rounded-md border border-gold-500/30">
@@ -192,7 +192,7 @@ export function Carousel() {
         </motion.div>
 
         {/* Rich Animated Pagination & Controls */}
-        <div className="flex flex-col items-center justify-center gap-6 mt-12 mx-auto">
+        <div className="flex flex-col items-center justify-center gap-[38px] mt-14 mx-auto">
           <div className="flex items-center justify-center gap-3">
             {BIRTHDAY_IMAGES.map((_, index) => (
               <button

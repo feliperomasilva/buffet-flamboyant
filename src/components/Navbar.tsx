@@ -72,7 +72,7 @@ export function Navbar() {
         </button>
 
         {/* Desktop Liquid Glass Navigation Links */}
-        <div className="hidden md:flex items-center gap-1.5 bg-black/40 px-3.5 py-1.5 rounded-xl border border-white/10 backdrop-blur-md relative z-10 shadow-inner">
+        <div className="hidden md:flex items-center gap-1.5 xl:gap-[17px] bg-black/40 px-3.5 xl:px-[46px] py-1.5 rounded-xl border border-white/10 backdrop-blur-md relative z-10 shadow-inner">
           {NAV_ITEMS.map((item) => (
             <button
               key={item.href}
@@ -88,12 +88,12 @@ export function Navbar() {
         <div className="hidden sm:flex items-center relative z-10">
           <button
             onClick={() => handleNavClick('event-form')}
-            className="group relative inline-flex items-center gap-2.5 px-6 py-3 rounded-xl bg-gradient-to-r from-gold-300 via-gold-500 to-gold-600 text-dark-900 font-bold text-xs font-mono uppercase tracking-[0.2em] shadow-[0_0_30px_rgba(234,179,8,0.45)] hover:shadow-[0_0_45px_rgba(234,179,8,0.7)] hover:border-gold-200 border border-gold-300/60 transition-all duration-300 active:scale-95 cursor-pointer overflow-hidden"
+            className="group relative inline-flex items-center gap-3 px-6 py-3 rounded-xl bg-gradient-to-r from-gold-300 via-gold-500 to-gold-600 text-dark-900 font-bold text-xs font-mono uppercase tracking-[0.2em] shadow-[0_0_30px_rgba(234,179,8,0.45)] hover:shadow-[0_0_45px_rgba(234,179,8,0.7)] hover:border-gold-200 border border-gold-300/60 transition-all duration-300 active:scale-95 cursor-pointer overflow-hidden"
           >
             <span className="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300 pointer-events-none" />
             <span className="relative z-10">Orçamento</span>
-            <div className="relative z-10 w-5 h-5 rounded-lg bg-dark-900/15 flex items-center justify-center transition-transform group-hover:translate-x-1">
-              <svg className="w-3.5 h-3.5 text-dark-900" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <div className="relative z-10 w-6 h-6 rounded-lg bg-dark-900/15 flex items-center justify-center transition-transform group-hover:translate-x-1">
+              <svg className="w-4 h-4 text-dark-900" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M14 5l7 7m0 0l-7 7m7-7H3" />
               </svg>
             </div>

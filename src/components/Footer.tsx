@@ -34,11 +34,11 @@ export function Footer() {
   };
 
   return (
-    <footer className="section-minimal border-t border-gold-500/20 bg-gradient-to-b from-[#050505] to-[#0a0a0a] relative overflow-hidden" id="footer" role="contentinfo">
+    <footer className="section-minimal sm:pt-[242px]! sm:pb-[179px]! border-t border-gold-500/20 bg-gradient-to-b from-[#050505] to-[#0a0a0a] relative overflow-hidden" id="footer" role="contentinfo">
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-gold-500/5 via-transparent to-transparent pointer-events-none" />
 
       <div className="container-minimal max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="card-minimal grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16 w-full border border-gold-500/25 bg-black/40 backdrop-blur-xl">
+        <div className="card-minimal grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16 sm:mb-[77px] w-full border border-gold-500/25 bg-black/40 backdrop-blur-xl">
 
           {/* Company info */}
           <div className="flex flex-col items-start text-left">
@@ -122,7 +122,7 @@ export function Footer() {
           <p>© {currentYear} Buffet Flamboyant. Todos os direitos reservados. Inovar é a nossa tradição.</p>
           <button
             onClick={() => handleNavClick('hero')}
-            className="text-gold-300 hover:text-gold-200 transition-colors cursor-pointer flex items-center gap-2 px-4 py-2 bg-white/5 border border-white/10 rounded-lg hover:border-gold-500/40"
+            className="sm:mt-[14px] text-gold-300 hover:text-gold-200 transition-colors cursor-pointer flex items-center gap-2 px-4 py-2 bg-white/5 border border-white/10 rounded-lg hover:border-gold-500/40"
           >
             <span>Voltar ao topo</span>
             <span className="text-gold-400">↑</span>

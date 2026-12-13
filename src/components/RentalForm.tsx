@@ -153,13 +153,13 @@ export function RentalForm() {
 
   return (
     <>
-      <section className="section-minimal text-center" id="rental-section" aria-label="Locação de Materiais">
+      <section className="section-minimal sm:pt-[134px]! text-center" id="rental-section" aria-label="Locação de Materiais">
         <div className="container-minimal">
           <span className="eyebrow-minimal">Locação</span>
-          <h2 className="text-3xl sm:text-5xl font-display font-bold tracking-tight gradient-gold mt-2 mb-4">
+          <h2 className="text-3xl sm:text-5xl font-display font-bold tracking-tight gradient-gold mt-2 sm:mt-[5px] mb-4 sm:mb-[23px]">
             Locação de Materiais
           </h2>
-          <p className="text-cream-200/75 text-sm sm:text-base max-w-xl mx-auto font-light mb-10">
+          <p className="text-cream-200/75 text-sm sm:text-base max-w-xl mx-auto font-light mb-10 sm:mb-[212px]">
             Monte sua seleção de equipamentos com facilidade.
           </p>
 
