@@ -42,7 +42,7 @@ export function Navbar() {
       className="fixed top-0 left-0 right-0 z-50 flex justify-center px-4 sm:px-8 pt-6 pointer-events-none"
     >
       <nav
-        className={`pointer-events-auto flex items-center justify-between gap-6 px-6 sm:px-8 py-3.5 transition-all duration-700 backdrop-blur-3xl ${
+        className={`pointer-events-auto flex items-center justify-between gap-6 px-6 sm:px-10 py-4 transition-all duration-700 backdrop-blur-3xl ${
           isScrolled
             ? 'bg-[#080808]/90 border border-gold-500/40 shadow-[0_25px_60px_rgba(0,0,0,0.9),inset_0_1px_1px_rgba(255,255,255,0.2)] rounded-2xl'
             : 'bg-[#050505]/60 border border-gold-500/20 shadow-[0_15px_40px_rgba(0,0,0,0.6),inset_0_1px_1px_rgba(255,255,255,0.15)] rounded-2xl'
@@ -72,7 +72,7 @@ export function Navbar() {
         </button>
 
         {/* Desktop Liquid Glass Navigation Links */}
-        <div className="hidden md:flex items-center gap-1.5 bg-black/40 px-3.5 py-1.5 rounded-xl border border-white/10 backdrop-blur-md relative z-10 shadow-inner">
+        <div className="hidden md:flex items-center gap-[17px] bg-black/40 px-5 py-2 rounded-xl border border-white/10 backdrop-blur-md relative z-10 shadow-inner">
           {NAV_ITEMS.map((item) => (
             <button
               key={item.href}
@@ -82,22 +82,6 @@ export function Navbar() {
               {item.label}
             </button>
           ))}
-        </div>
-
-        {/* Action CTA with Liquid Glass Glow */}
-        <div className="hidden sm:flex items-center relative z-10">
-          <button
-            onClick={() => handleNavClick('event-form')}
-            className="group relative inline-flex items-center gap-2.5 px-6 py-3 rounded-xl bg-gradient-to-r from-gold-300 via-gold-500 to-gold-600 text-dark-900 font-bold text-xs font-mono uppercase tracking-[0.2em] shadow-[0_0_30px_rgba(234,179,8,0.45)] hover:shadow-[0_0_45px_rgba(234,179,8,0.7)] hover:border-gold-200 border border-gold-300/60 transition-all duration-300 active:scale-95 cursor-pointer overflow-hidden"
-          >
-            <span className="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300 pointer-events-none" />
-            <span className="relative z-10">Orçamento</span>
-            <div className="relative z-10 w-5 h-5 rounded-lg bg-dark-900/15 flex items-center justify-center transition-transform group-hover:translate-x-1">
-              <svg className="w-3.5 h-3.5 text-dark-900" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M14 5l7 7m0 0l-7 7m7-7H3" />
-              </svg>
-            </div>
-          </button>
         </div>
 
         {/* Mobile Hamburger Button */}

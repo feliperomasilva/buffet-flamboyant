@@ -138,7 +138,8 @@ body {
   position: relative;
   padding-top: 10rem;
   padding-bottom: 10rem;
-  background-color: #050505;
+  background-color: rgba(5, 5, 5, 0.65);
+  backdrop-filter: blur(8px);
 }
 
 @media (min-width: 640px) {
@@ -157,12 +158,13 @@ body {
   padding-right: 1.5rem;
   display: flex;
   flex-direction: column;
-  items-center: center;
+  align-items: center;
   justify-content: center;
 }
 
 .card-minimal {
-  background-color: #0c0c0c;
+  background-color: rgba(12, 12, 12, 0.75);
+  backdrop-filter: blur(16px);
   border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 16px;
   padding: 2.5rem;

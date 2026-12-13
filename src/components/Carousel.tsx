@@ -72,10 +72,10 @@ export function Carousel() {
   }, [handlePrev, handleNext]);
 
   return (
-    <section className="section-minimal flex flex-col items-center justify-center text-center overflow-hidden" id="carousel" aria-label="Celebrações">
+    <section className="pt-16 sm:pt-24 pb-16 sm:pb-24 flex flex-col items-center justify-center text-center overflow-hidden bg-[#050505]" id="carousel" aria-label="Celebrações">
       <div className="container-minimal w-full flex flex-col items-center justify-center mx-auto">
         <motion.div
-          className="mb-16 max-w-3xl mx-auto px-4 text-center"
+          className="mb-12 max-w-3xl mx-auto px-4 text-center pt-4"
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
@@ -90,8 +90,8 @@ export function Carousel() {
           </p>
         </motion.div>
 
-        {/* Carousel Showcase with Prominent Center Image & Smaller Peek Sides */}
-        <div className="relative w-full max-w-[1450px] mx-auto flex items-center justify-center gap-6 py-4 px-2">
+        {/* Carousel Showcase with Prominent Center Image & Smaller Peek Sides (1267px max-width on large screens) */}
+        <div className="relative w-full max-w-[1267px] mx-auto flex items-center justify-center gap-6 pt-6 pb-4 px-2">
           {/* Previous Peek Slide (Smaller) */}
           <motion.div
             onClick={handlePrev}
@@ -192,7 +192,7 @@ export function Carousel() {
         </motion.div>
 
         {/* Rich Animated Pagination & Controls */}
-        <div className="flex flex-col items-center justify-center gap-6 mt-12 mx-auto">
+        <div className="flex flex-col items-center justify-center gap-10 mt-16 mx-auto">
           <div className="flex items-center justify-center gap-3">
             {BIRTHDAY_IMAGES.map((_, index) => (
               <button

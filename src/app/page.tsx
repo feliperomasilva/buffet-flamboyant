@@ -1,10 +1,11 @@
 import { Navbar } from '@/components/Navbar';
 import { Hero } from '@/components/Hero';
-import { Carousel } from '@/components/Carousel';
+import { EdgeBlurCarousel } from '@/components/EdgeBlurCarousel';
 import { EventBookingForm } from '@/components/EventBookingForm';
 import { ThreePillars } from '@/components/ThreePillars';
 import { RentalForm } from '@/components/RentalForm';
 import { Footer } from '@/components/Footer';
+import { MeshDriftBackground } from '@/components/MeshDriftBackground';
 
 export default function Home() {
   return (
@@ -12,23 +13,28 @@ export default function Home() {
       {/* Floating Island Navigation */}
       <Navbar />
 
-      {/* Hero Section */}
+      {/* Hero Section - Untouched */}
       <Hero />
 
-      {/* Events Carousel */}
-      <Carousel />
+      {/* Post-Hero Container with Fixed Mesh Drift WebGL Shader Background */}
+      <div className="relative w-full overflow-hidden">
+        <MeshDriftBackground className="fixed inset-0 -z-10 pointer-events-none opacity-50" />
 
-      {/* Event Booking Form (Right below carousel) */}
-      <EventBookingForm />
+        {/* Edge Blur Marquee Carousel (Celebrações) */}
+        <EdgeBlurCarousel />
 
-      {/* Three Pillars with Doppelrand Architecture */}
-      <ThreePillars />
+        {/* Event Booking Form with embedded old Carousel (Orçamento) */}
+        <EventBookingForm />
 
-      {/* Rental Section */}
-      <RentalForm />
+        {/* Three Pillars with Doppelrand Architecture */}
+        <ThreePillars />
 
-      {/* Footer */}
-      <Footer />
+        {/* Rental Section */}
+        <RentalForm />
+
+        {/* Footer */}
+        <Footer />
+      </div>
     </main>
   );
 }

@@ -29,25 +29,25 @@ const PILLARS = [
 
 export function ThreePillars() {
   return (
-    <section className="section-minimal relative overflow-hidden" id="pillars" aria-label="Nossos diferenciais">
+    <section className="pt-16 sm:pt-24 pb-16 sm:pb-24 relative overflow-hidden bg-[#050505]" id="pillars" aria-label="Nossos diferenciais">
       <div className="container-minimal relative z-10">
         <motion.div
-          className="text-center mb-20 max-w-2xl mx-auto"
+          className="text-center mb-16 max-w-2xl mx-auto pt-2"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
         >
           <span className="eyebrow-minimal">Diferenciais</span>
-          <h2 className="text-3xl sm:text-5xl font-display font-bold tracking-tight gradient-gold mt-2">
+          <h2 className="text-3xl sm:text-5xl font-display font-bold tracking-tight gradient-gold mt-3">
             Referência Absoluta
           </h2>
-          <p className="text-cream-200/80 text-base sm:text-lg mt-4 font-light">
+          <p className="text-cream-200/80 text-base sm:text-lg mt-6 font-light">
             O padrão de excelência que define cada celebração no Buffet Flamboyant.
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-10 mt-4">
           {PILLARS.map((pillar, index) => (
             <motion.div
               key={pillar.id}

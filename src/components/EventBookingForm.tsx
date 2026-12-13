@@ -8,6 +8,7 @@ import { Button } from '@/components/ui/Button';
 import { Input, Textarea } from '@/components/ui/Input';
 import { openEventWhatsApp } from '@/lib/whatsapp';
 import { validateEmail, cn } from '@/lib/utils';
+import { Carousel } from './Carousel';
 
 interface FormData {
   eventType: string;
@@ -155,10 +156,15 @@ export function EventBookingForm() {
 
           <button
             onClick={() => setIsOpen(true)}
-            className="btn-editorial text-sm sm:text-base px-8 py-4"
+            className="btn-editorial text-sm sm:text-base px-8 py-4 mb-16"
           >
             Iniciar Orçamento Interativo
           </button>
+
+          {/* Embedded Carousel */}
+          <div className="w-full max-w-6xl mx-auto mt-6">
+            <Carousel />
+          </div>
         </div>
       </section>
 
